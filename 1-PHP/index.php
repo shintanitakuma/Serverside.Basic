@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -9,8 +10,9 @@
   <title>【参考】 | 基礎カリキュラム（PHP）</title>
   <meta name="description" content="01 | 基礎カリキュラム（PHP）のdescriptionです">
 </head>
+
 <body>
-<!--
+  <!--
   phpはこのようにhtml（の記述）に埋め込むことができます。
   コメントアウトの仕様もhtmlファイルとなんら変わりません。
 
@@ -570,4 +572,5 @@
     <p>&copy;MAISON MARC</p>
   </footer>
 </body>
+
 </html>
