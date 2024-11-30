@@ -1,0 +1,19 @@
+version: '3.9'
+
+services:
+  db:
+    image: mysql:8.0 # 使用するMySQLのバージョン
+    container_name: mysql-container # コンテナ名
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword # rootユーザーのパスワード
+      MYSQL_DATABASE: curriculumDB       # 作成するデータベース名
+      MYSQL_USER: new_user               # 作成するユーザー名
+      MYSQL_PASSWORD: password           # 上記ユーザーのパスワード
+    ports:
+      - "3307:3306" # ホストとコンテナのポートをバインド
+    volumes:
+      - db_data:/var/lib/mysql # データ永続化用のボリュームを設定
+
+volumes:
+  db_data:
+    driver: local
