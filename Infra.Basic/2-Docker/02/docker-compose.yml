@@ -1,0 +1,28 @@
+version: '3'
+services:
+  app:
+    build:
+      context: .  # Replace with the path to your Dockerfile
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    volumes:
+      - ./app:/var/www/html  # Mount your application directory
+    networks:
+      - dev_network
+
+  database:
+    image: mysql:latest
+    environment:
+      MYSQL_ROOT_PASSWORD: example_password
+      MYSQL_DATABASE: example_db
+      MYSQL_USER: example_user
+      MYSQL_PASSWORD: example_password
+    ports:
+      - "3306:3306"
+    networks:
+      - dev_network
+
+networks:
+  dev_network:
+    driver: bridge
